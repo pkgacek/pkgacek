@@ -1,8 +1,6 @@
 # **Piotr Gacek**
 
-## **Remote senior front end developer with +4 years of experience. Focused on user experience, design, clean code and accessibility.**
-
-- Link: [linkedin.com/in/lesson-learned/](https://www.linkedin.com/in/lesson-learned/)
+## **Remote senior front end developer with +7 years of experience. Focused on user experience, design, clean code and accessibility.**
 
 ### Skills
 
